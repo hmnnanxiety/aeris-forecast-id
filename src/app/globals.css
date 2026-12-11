@@ -1,0 +1,255 @@
+
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--aeris-display);
+  --font-sans: var(--aeris-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-forest-950: var(--forest-950);
+  --color-forest-900: var(--forest-900);
+  --color-forest-800: var(--forest-800);
+  --color-forest-600: var(--forest-600);
+  --color-sage-400: var(--sage-400);
+  --color-lime-200: var(--lime-200);
+  --color-mist-100: var(--mist-100);
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-secondary: var(--surface-secondary);
+  --color-foreground: var(--foreground);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+  --color-accent: var(--accent);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-destructive: var(--destructive);
+  --color-info: var(--info);
+  --color-chart-actual: var(--chart-actual);
+  --color-chart-estimated: var(--chart-estimated);
+  --color-chart-residual-positive: var(--chart-residual-positive);
+  --color-chart-residual-negative: var(--chart-residual-negative);
+  --color-chart-grid: var(--chart-grid);
+  --color-muted: var(--surface-secondary);
+  --color-secondary: var(--surface-secondary);
+  --color-secondary-foreground: var(--foreground);
+  --color-input: var(--border-strong);
+  --radius-xs: var(--aeris-radius-xs);
+  --radius-sm: var(--aeris-radius-sm);
+  --radius-md: var(--aeris-radius-md);
+  --radius-lg: var(--aeris-radius-lg);
+  --radius-xl: var(--aeris-radius-xl);
+  --container-shell: var(--container-width);
+  --container-shell-wide: var(--container-wide);
+  --spacing-page: var(--page-padding);
+  --spacing-section: var(--section-spacing);
+  --ease-out: var(--aeris-ease-out);
+}
+
+:root {
+  /* Brand */
+  --forest-950: #102a22;
+  --forest-900: #183e32;
+  --forest-800: #234c3c;
+  --forest-600: #466b56;
+  --sage-400: #86a992;
+  --lime-200: #d8ebb1;
+  --mist-100: #E8F7EA;
+
+  /* Surfaces */
+  --background: #F6F8F6;
+  --surface: #ffffff;
+  --surface-secondary: #E8F7EA;
+
+  /* Typography */
+  --foreground: #102A20;
+  --text-secondary: #4B5E55;
+  --text-muted: #68776d;
+
+  /* Interactive */
+  --primary: #006E16;
+  --primary-foreground: #ffffff;
+  --primary-hover: #006e16;
+  --accent: #E8F7EA;
+  --border: #DCE3DD;
+  --border-strong: #8b9a90;
+  --ring: #36694f;
+
+  /* Semantic */
+  --success: #216b4b;
+  --warning: #D97706;
+  --destructive: #b42318;
+  --info: #0284C7;
+
+  /* Charts */
+  --chart-actual: #183e32;
+  --chart-estimated: #658b72;
+  --chart-residual-positive: #936015;
+  --chart-residual-negative: #547d9d;
+  --chart-grid: #DCE3DD;
+
+  /* Radius */
+  --aeris-radius-xs: 16px;
+  --aeris-radius-sm: 6px;
+  --aeris-radius-md: 24px;
+  --aeris-radius-lg: 12px;
+  --aeris-radius-xl: 16px;
+
+  /* Layout */
+  --container-width: 1280px;
+  --container-wide: 1440px;
+  --page-padding: clamp(16px, 4vw, 64px);
+  --section-spacing: clamp(48px, 8vw, 128px);
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-normal: 200ms;
+  --duration-slow: 300ms;
+  --aeris-ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--aeris-sans), sans-serif;
+}
+
+.metric,
+table,
+input[type="number"] {
+  font-family: var(--font-geist-mono), monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 1;
+  top: 1rem;
+  left: var(--page-padding);
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+}
+
+.skip-link:not(:focus) {
+  clip-path: inset(50%);
+}
+
+.shell {
+  width: 100%;
+  max-width: var(--container-width);
+  margin-inline: auto;
+  padding-inline: var(--page-padding);
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+}
+
+.shell-nav,
+.nav-links,
+.footer-content {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+
+.shell-nav {
+  padding-block: 0.75rem;
+}
+
+.wordmark {
+  color: var(--primary);
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.075em;
+}
+
+.nav-links {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.nav-links a,
+.estimation-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+}
+
+.nav-links a:hover,
+.site-footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.estimation-link {
+  padding-inline: 1rem;
+  border-radius: var(--aeris-radius-xs);
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background-color var(--duration-fast) var(--aeris-ease-out);
+}
+
+.estimation-link:hover {
+  background: var(--primary-hover);
+}
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.footer-content {
+  padding-block: 1.5rem;
+}
+
+.site-footer a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: var(--primary);
+}
+
+@media (max-width: 42rem) {
+  .nav-links {
+    order: 1;
+    width: 100%;
+    column-gap: 0.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-normal: 0ms;
+    --duration-slow: 0ms;
+    scroll-behavior: auto;
+  }
+}
+
+h1,h2,h3,.wordmark { font-family:var(--aeris-display),sans-serif; font-weight:700; letter-spacing:-.025em }
+.wordmark { color:var(--foreground) }
+.nav-links { font-weight:500 }
+.site-header { background:var(--surface) }
+.estimation-link,button[type=submit] { background-color:#00880d; border-radius:999px }
+input,select,input[type=number],button,summary { font-family:var(--aeris-sans),sans-serif }
+summary { cursor:pointer }
+@media(prefers-reduced-motion:no-preference){button:active,.estimation-link:active { transform:scale(.98) }}
+
+.nav-links { gap:.35rem .85rem }
+.shell-nav { gap:.5rem 1rem }
+@media(max-width:50rem){.nav-links{order:1;width:100%;justify-content:flex-start}}
