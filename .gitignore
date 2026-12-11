@@ -40,3 +40,7 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 "debug.log" 
+
+.venv/
+__pycache__/
+/reports/

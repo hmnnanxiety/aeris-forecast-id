@@ -1,36 +1,19 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Aeris Indonesia
 
-## Getting Started
+Prakiraan PM2.5 per jam untuk 48 kota Indonesia. Next.js menyajikan antarmuka, sedangkan fungsi Python di Vercel menjalankan lima model dari `artifacts/indonesia_pm25_forecaster.joblib`.
 
-First, run the development server:
+## Menjalankan aplikasi
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Gunakan Node.js yang mendukung Next.js 16 dan Python 3.12. Dari root proyek, jalankan `npm ci`, instal dependensi Python dengan `python -m pip install -r requirements.txt`, lalu jalankan `npm run dev:all` dari lingkungan Python yang sama. Next.js meneruskan permintaan `/api/*` ke server Python lokal di `127.0.0.1:8000`. Untuk menjalankan keduanya di terminal terpisah, gunakan `python scripts/dev_api.py` dan `npm run dev`.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Data dan inferensi
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+`GET /api/forecast?city=Jakarta` mengambil cuaca dan PM2.5 melalui Open-Meteo. `POST /api/forecast` juga menerima objek simulasi. Jika layanan gagal, Aeris menggunakan riwayat kota terdekat dari data uji, menampilkan tanggal arsip, dan menggunakan cuaca arsip pada horizon yang sama. CSV tidak menyimpan arah angin. Dalam mode arsip, model menerima komponen angin yang hilang dan konsentrasi hulu dari CSV, kecuali pengguna menentukan arah angin.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`GET /api/analytics?city=ALL&horizon=1&limit=168` menyajikan metrik nasional, MAE untuk kota dan horizon terpilih, serta deret per jam berdasarkan waktu penerbitan prakiraan. Pilihan semua kota merata-ratakan konsentrasi per jam. Nilai yang hilang ditampilkan sebagai celah pada grafik.
 
-## Learn More
+Label pada pembacaan per jam bersifat indikatif. Empat label tampilan menggunakan batas konsentrasi 15, 25, dan 37,5 µg/m³ dari nilai panduan dan dua sasaran antara WHO untuk rerata 24 jam. Nama kategori merupakan interpretasi Aeris. [Tabel WHO](https://www.ncbi.nlm.nih.gov/books/NBK574591/table/ch3.tab6/). ISPU Indonesia dan pedoman WHO memiliki periode penilaian serta definisi tersendiri.
 
-To learn more about Next.js, take a look at the following resources:
+## Pemeriksaan
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Jalankan `npm run lint` dan `npm run build`. Versi scikit-learn untuk inferensi mengikuti metadata model (1.6.1).

@@ -1,0 +1,253 @@
+
+> tmp-next@0.1.0 qa
+> node scripts/qa-axe.mjs
+
+Checking / at 360×800
+Checking /estimator at 360×800
+Checking /analytics at 360×800
+Checking /methodology at 360×800
+Checking / at 768×1024
+Checking /estimator at 768×1024
+Checking /analytics at 768×1024
+Checking /methodology at 768×1024
+Checking / at 1280×800
+Checking /estimator at 1280×800
+Checking /analytics at 1280×800
+Checking /methodology at 1280×800
+[
+  {
+    "route": "/",
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "states": [
+      {
+        "state": "loaded",
+        "violations": [],
+        "layout": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/estimator",
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "states": [
+      {
+        "state": "loaded",
+        "violations": [],
+        "layout": []
+      },
+      {
+        "state": "city picker open",
+        "violations": [],
+        "layout": []
+      },
+      {
+        "state": "simulation selected",
+        "violations": [],
+        "layout": []
+      },
+      {
+        "state": "mobile navigation open",
+        "violations": [],
+        "layout": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/analytics",
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "states": [
+      {
+        "state": "loaded",
+        "violations": [],
+        "layout": []
+      },
+      {
+        "state": "+1 Jam",
+        "violations": [],
+        "layout": []
+      },
+      {
+        "state": "+6 Jam",
+        "violations": [],
+        "layout": []
+      },
+      {
+        "state": "+24 Jam",
+        "violations": [],
+        "layout": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/methodology",
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "states": [
+      {
+        "state": "loaded",
+        "violations": [],
+        "layout": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "states": [
+      {
+        "state": "loaded",
+        "violations": [],
+        "layout": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/estimator",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "states": [
+      {
+        "state": "loaded",
+        "violations": [],
+        "layout": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/analytics",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "states": [
+      {
+        "state": "loaded",
+        "violations": [],
+        "layout": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/methodology",
+    "viewport": {
+      "width": 768,
+      "height": 1024
+    },
+    "states": [
+      {
+        "state": "loaded",
+        "violations": [],
+        "layout": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "states": [
+      {
+        "state": "loaded",
+        "violations": [],
+        "layout": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/estimator",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "states": [
+      {
+        "state": "loaded",
+        "violations": [],
+        "layout": []
+      },
+      {
+        "state": "city picker open",
+        "violations": [],
+        "layout": []
+      },
+      {
+        "state": "simulation selected",
+        "violations": [],
+        "layout": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/analytics",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "states": [
+      {
+        "state": "loaded",
+        "violations": [],
+        "layout": []
+      },
+      {
+        "state": "+1 Jam",
+        "violations": [],
+        "layout": []
+      },
+      {
+        "state": "+6 Jam",
+        "violations": [],
+        "layout": []
+      },
+      {
+        "state": "+24 Jam",
+        "violations": [],
+        "layout": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/methodology",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    },
+    "states": [
+      {
+        "state": "loaded",
+        "violations": [],
+        "layout": []
+      }
+    ],
+    "errors": []
+  }
+]

@@ -1,0 +1,341 @@
+{
+  "cities": [
+    {
+      "city": "Ambon",
+      "province": "Maluku"
+    },
+    {
+      "city": "Balikpapan",
+      "province": "Kalimantan Timur"
+    },
+    {
+      "city": "Banda Aceh",
+      "province": "Aceh"
+    },
+    {
+      "city": "Bandar Lampung",
+      "province": "Lampung"
+    },
+    {
+      "city": "Bandung",
+      "province": "Jawa Barat"
+    },
+    {
+      "city": "Banjarbaru",
+      "province": "Kalimantan Selatan"
+    },
+    {
+      "city": "Batam",
+      "province": "Kepulauan Riau"
+    },
+    {
+      "city": "Bekasi",
+      "province": "Jawa Barat"
+    },
+    {
+      "city": "Bengkulu",
+      "province": "Bengkulu"
+    },
+    {
+      "city": "Cilacap",
+      "province": "Jawa Tengah"
+    },
+    {
+      "city": "Cilegon",
+      "province": "Banten"
+    },
+    {
+      "city": "Denpasar",
+      "province": "Bali"
+    },
+    {
+      "city": "Dumai",
+      "province": "Riau"
+    },
+    {
+      "city": "Gorontalo",
+      "province": "Gorontalo"
+    },
+    {
+      "city": "Gresik",
+      "province": "Jawa Timur"
+    },
+    {
+      "city": "Jakarta",
+      "province": "DKI Jakarta"
+    },
+    {
+      "city": "Jambi",
+      "province": "Jambi"
+    },
+    {
+      "city": "Jayapura",
+      "province": "Papua"
+    },
+    {
+      "city": "Kendari",
+      "province": "Sulawesi Tenggara"
+    },
+    {
+      "city": "Kupang",
+      "province": "NTT"
+    },
+    {
+      "city": "Makassar",
+      "province": "Sulawesi Selatan"
+    },
+    {
+      "city": "Mamuju",
+      "province": "Sulawesi Barat"
+    },
+    {
+      "city": "Manado",
+      "province": "Sulawesi Utara"
+    },
+    {
+      "city": "Manokwari",
+      "province": "Papua Barat"
+    },
+    {
+      "city": "Mataram",
+      "province": "NTB"
+    },
+    {
+      "city": "Medan",
+      "province": "Sumatera Utara"
+    },
+    {
+      "city": "Merauke",
+      "province": "Papua Selatan"
+    },
+    {
+      "city": "Muara Enim",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "city": "Nabire",
+      "province": "Papua Tengah"
+    },
+    {
+      "city": "Padang",
+      "province": "Sumatera Barat"
+    },
+    {
+      "city": "Palangka Raya",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "city": "Palembang",
+      "province": "Sumatera Selatan"
+    },
+    {
+      "city": "Palu",
+      "province": "Sulawesi Tengah"
+    },
+    {
+      "city": "Pangkal Pinang",
+      "province": "Bangka Belitung"
+    },
+    {
+      "city": "Pekanbaru",
+      "province": "Riau"
+    },
+    {
+      "city": "Pontianak",
+      "province": "Kalimantan Barat"
+    },
+    {
+      "city": "Samarinda",
+      "province": "Kalimantan Timur"
+    },
+    {
+      "city": "Sampit",
+      "province": "Kalimantan Tengah"
+    },
+    {
+      "city": "Semarang",
+      "province": "Jawa Tengah"
+    },
+    {
+      "city": "Serang",
+      "province": "Banten"
+    },
+    {
+      "city": "Sofifi",
+      "province": "Maluku Utara"
+    },
+    {
+      "city": "Sorong",
+      "province": "Papua Barat Daya"
+    },
+    {
+      "city": "Surabaya",
+      "province": "Jawa Timur"
+    },
+    {
+      "city": "Tanjung Pinang",
+      "province": "Kepulauan Riau"
+    },
+    {
+      "city": "Tanjung Selor",
+      "province": "Kalimantan Utara"
+    },
+    {
+      "city": "Timika",
+      "province": "Papua Tengah"
+    },
+    {
+      "city": "Wamena",
+      "province": "Papua Pegunungan"
+    },
+    {
+      "city": "Yogyakarta",
+      "province": "DI Yogyakarta"
+    }
+  ],
+  "presets": {
+    "wind": [
+      {
+        "id": "calm",
+        "label": "Tenang / Pengap",
+        "hint": "Daun diam, asap naik lurus",
+        "speed_kmh": 3.0
+      },
+      {
+        "id": "breeze",
+        "label": "Sepoi-sepoi",
+        "hint": "Angin terasa di wajah, daun bergoyang pelan",
+        "speed_kmh": 12.0
+      },
+      {
+        "id": "windy",
+        "label": "Berangin",
+        "hint": "Ranting bergerak, debu jalanan mulai tersapu",
+        "speed_kmh": 24.0
+      },
+      {
+        "id": "strong",
+        "label": "Kencang",
+        "hint": "Dahan pohon bergoyang, udara cepat bersih",
+        "speed_kmh": 40.0
+      }
+    ],
+    "rain": [
+      {
+        "id": "dry",
+        "label": "Kering",
+        "hint": "Tidak ada hujan",
+        "precip_mm": 0.0
+      },
+      {
+        "id": "drizzle",
+        "label": "Gerimis Tipis",
+        "hint": "Rintik ringan, jalan baru mulai basah",
+        "precip_mm": 1.0
+      },
+      {
+        "id": "moderate",
+        "label": "Hujan Sedang",
+        "hint": "Hujan merata, perlu payung",
+        "precip_mm": 5.0
+      },
+      {
+        "id": "heavy",
+        "label": "Hujan Deras",
+        "hint": "Pandangan agak kabur, debu cepat tercuci",
+        "precip_mm": 15.0
+      }
+    ],
+    "thermal": [
+      {
+        "id": "cool_humid",
+        "label": "Sejuk & Lembap",
+        "hint": "Khas pagi hari atau dataran tinggi",
+        "temp_c": 23.0,
+        "rh_pct": 88.0
+      },
+      {
+        "id": "warm_normal",
+        "label": "Hangat Normal",
+        "hint": "Siang hari berawan",
+        "temp_c": 29.0,
+        "rh_pct": 72.0
+      },
+      {
+        "id": "hot_dry",
+        "label": "Panas Terik",
+        "hint": "Tengah hari kemarau, udara terasa kering",
+        "temp_c": 34.0,
+        "rh_pct": 52.0
+      }
+    ],
+    "baseline_pm25": [
+      {
+        "id": "clear",
+        "label": "Udara Bening",
+        "hint": "Langit bersih, jarak pandang jauh",
+        "pm25": 12.0
+      },
+      {
+        "id": "dusty",
+        "label": "Agak Berdebu",
+        "hint": "Khas jam berangkat atau pulang kerja",
+        "pm25": 40.0
+      },
+      {
+        "id": "hazy",
+        "label": "Kabut Polusi",
+        "hint": "Langit tampak kelabu di kejauhan",
+        "pm25": 95.0
+      },
+      {
+        "id": "thick_smoke",
+        "label": "Asap Pekat",
+        "hint": "Terasa perih atau bau asap",
+        "pm25": 170.0
+      }
+    ],
+    "compass": [
+      {
+        "id": "N",
+        "label": "Utara",
+        "deg": 0.0
+      },
+      {
+        "id": "NE",
+        "label": "Timur Laut",
+        "deg": 45.0
+      },
+      {
+        "id": "E",
+        "label": "Timur",
+        "deg": 90.0
+      },
+      {
+        "id": "SE",
+        "label": "Tenggara",
+        "deg": 135.0
+      },
+      {
+        "id": "S",
+        "label": "Selatan",
+        "deg": 180.0
+      },
+      {
+        "id": "SW",
+        "label": "Barat Daya",
+        "deg": 225.0
+      },
+      {
+        "id": "W",
+        "label": "Barat",
+        "deg": 270.0
+      },
+      {
+        "id": "NW",
+        "label": "Barat Laut",
+        "deg": 315.0
+      }
+    ]
+  }
+}
